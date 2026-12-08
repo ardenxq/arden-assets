@@ -1,0 +1,32 @@
+# Arden visual log
+
+Rule (9 Dec 2026): every post gets its own design concept. Do not reuse the concept of any of the last 5 posts. Take the concept from the post's subject (its everyday analogy, object or place), not from a template. Add a line here for every approved design.
+
+Keep constant on every post: the handle @ardenxqg, the disclaimer line where needed, plain Bahasa Indonesia (English on X). Everything else (palette, fonts, layout) can change.
+
+Gold/XAUUSD posts can use a dark trading-terminal candlestick chart (tools/candles.py, MT5-like look). Rules for it:
+- Label it "Ilustrasi, bukan data asli" unless every candle is real, verified data.
+- No MetaTrader/MetaQuotes logos, names or copied UI chrome. A generic dark chart with a right-side price scale is fine.
+- No entry/exit levels as advice; Buy/Sell marks only to explain a concept.
+
+Fonts available in fonts/ (OFL): Bricolage Grotesque, VT323 (LED), Special Elite (typewriter), Rubik Mono One (stamp), Caveat (handwriting), Fraunces (serif), Space Grotesk, Dela Gothic One. System: Inter, Anton, Archivo Black, Bitter, Lora, Montserrat, Poppins, DejaVu Sans Mono.
+
+Tools: tools/render_slides.py renders every .slide element in an HTML file to PNG (carousels). tools/render.py renders one #c element. tools/make.py is the old yellow/black generator (retired as default).
+
+## Used
+
+| Date | Post | Concept | Palette | Type |
+|---|---|---|---|---|
+| 4–8 Dec 2026 | NFP, oil, rupiah, Fed odds | Yellow poster / black bar chart (make.py) | #FFD43B, #0E0E0E | Inter |
+| 11 Dec 2026 (pending) | Mitos vs Fakta 01: trading = judi? | Government form + violet rubber stamp "SETENGAH BENAR", checkboxes with handwritten ticks | mint paper #DCEBDF, violet #5B36C9 | Special Elite, Rubik Mono One, Caveat, Space Grotesk |
+| 12 Dec 2026 (pending) | Trading dari Nol eps 1 (5 slides) | Money-changer LED rate board + dark XAUUSD terminal chart | cobalt #2340C8, navy #0C1A5B, LED amber #FFB21A | Bricolage Grotesque, VT323 |
+
+## Concept backlog (unused)
+- Struk belanja / receipt: one candlestick = one day's receipt (good for chart reading).
+- Jadwal kereta / departure board: economic calendar of the week.
+- Prakiraan cuaca: "cuaca pasar" for the week ahead (sunny/stormy = calm/volatile).
+- Rapor sekolah: NFP and other data as a report card with grades.
+- Label gizi / komposisi: "isi" of a trading plan (entry reason, stop loss, size).
+- Boarding pass: preparing before a big news night.
+- Peta jalur MRT/TransJakarta: steps from beginner to first trade.
+Avoid: fake chat screenshots, fake testimonials, profit screenshots, real people's faces.
