@@ -1,0 +1,85 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Dela;src:url(../../fonts/dela-gothic-one-latin-400-normal.woff2)}
+@font-face{font-family:Hand;src:url(../../fonts/caveat-latin-700-normal.woff2)}
+@font-face{font-family:Sg;src:url(../../fonts/space-grotesk-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Sg;src:url(../../fonts/space-grotesk-latin-700-normal.woff2);font-weight:700}
+body{margin:0;background:#777;padding:40px;display:flex;flex-direction:column;gap:40px}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#F5F8FA;color:#14213D;font-family:Sg;
+ background-image:linear-gradient(#e3eaf1 2px,transparent 2px),linear-gradient(90deg,#e3eaf1 2px,transparent 2px);background-size:54px 54px}
+.frame{position:absolute;inset:30px;border:14px solid #C9D2DB;border-radius:10px;box-shadow:inset 0 0 0 3px #aab6c2}
+h1{position:absolute;left:90px;top:96px;width:900px;margin:0;font-family:Dela;font-weight:400;font-size:84px;line-height:1.08;letter-spacing:-.01em}
+.sub{position:absolute;left:92px;top:310px;width:860px;font-size:34px;line-height:1.35}
+.plot{position:absolute;left:90px;top:500px;width:900px;height:460px}
+.gl{position:absolute;left:150px;right:0;border-top:3px dashed #9fb0c2}
+.yl{position:absolute;left:0;font-family:Hand;font-size:44px;color:#14213D}
+.dot{position:absolute;width:50px;height:50px;border-radius:50%;box-shadow:0 3px 0 rgba(0,0,0,.18),inset -8px -8px 0 rgba(0,0,0,.08),inset 8px 8px 0 rgba(255,255,255,.35)}
+.axis{position:absolute;left:92px;top:420px;font-family:Hand;font-size:36px;color:#5a6b7d}
+.note{position:absolute;right:92px;top:985px;font-size:24px;color:#5a6b7d}
+.bar{position:absolute;left:90px;right:90px;top:1040px;height:140px;display:flex;gap:24px;align-items:stretch}
+.now{background:#14213D;color:#fff;font-size:32px;font-weight:700;padding:26px 30px;border-radius:6px;display:flex;align-items:center}
+.when{flex:1;background:#FFB703;padding:20px 28px;border-radius:6px}
+.when b{display:block;font-family:Dela;font-weight:400;font-size:36px;white-space:nowrap;margin-bottom:6px}
+.when span{font-size:26px}
+.foot{position:absolute;left:92px;right:92px;bottom:66px;display:flex;justify-content:space-between;font-size:24px;color:#3d4d5f}
+</style></head><body>
+<section class="slide"><div class="frame"></div>
+<h1>Satu pejabat Fed, satu titik.</h1><div class="sub">Tiap titik = tebakan satu pejabat: suku bunga di akhir tahun depan ada di level mana.</div>
+<div class="plot"><div class="gl" style="top:421px"></div><div class="yl" style="top:400px">3,50%</div>
+<div class="gl" style="top:345px"></div><div class="yl" style="top:324px">3,75%</div>
+<div class="gl" style="top:269px"></div><div class="yl" style="top:247px">4,00%</div>
+<div class="gl" style="top:191px"></div><div class="yl" style="top:170px">4,25%</div>
+<div class="gl" style="top:115px"></div><div class="yl" style="top:94px">4,50%</div>
+<div class="gl" style="top:39px"></div><div class="yl" style="top:17px">4,75%</div>
+<div class="dot" style="left:439px;top:400px;background:#E63946;transform:rotate(-1deg)"></div>
+<div class="dot" style="left:377px;top:324px;background:#3A86FF;transform:rotate(2deg)"></div>
+<div class="dot" style="left:439px;top:324px;background:#FFB703;transform:rotate(12deg)"></div>
+<div class="dot" style="left:501px;top:324px;background:#FB8500;transform:rotate(-1deg)"></div>
+<div class="dot" style="left:284px;top:247px;background:#2A9D8F;transform:rotate(0deg)"></div>
+<div class="dot" style="left:346px;top:247px;background:#E63946;transform:rotate(2deg)"></div>
+<div class="dot" style="left:408px;top:247px;background:#3A86FF;transform:rotate(-9deg)"></div>
+<div class="dot" style="left:470px;top:247px;background:#FFB703;transform:rotate(0deg)"></div>
+<div class="dot" style="left:532px;top:247px;background:#FB8500;transform:rotate(4deg)"></div>
+<div class="dot" style="left:594px;top:247px;background:#2A9D8F;transform:rotate(8deg)"></div>
+<div class="dot" style="left:315px;top:170px;background:#E63946;transform:rotate(-11deg)"></div>
+<div class="dot" style="left:377px;top:170px;background:#3A86FF;transform:rotate(-6deg)"></div>
+<div class="dot" style="left:439px;top:170px;background:#FFB703;transform:rotate(-11deg)"></div>
+<div class="dot" style="left:501px;top:170px;background:#FB8500;transform:rotate(9deg)"></div>
+<div class="dot" style="left:563px;top:170px;background:#2A9D8F;transform:rotate(5deg)"></div>
+<div class="dot" style="left:377px;top:94px;background:#E63946;transform:rotate(-13deg)"></div>
+<div class="dot" style="left:439px;top:94px;background:#3A86FF;transform:rotate(14deg)"></div>
+<div class="dot" style="left:501px;top:94px;background:#FFB703;transform:rotate(13deg)"></div>
+<div class="dot" style="left:439px;top:17px;background:#FB8500;transform:rotate(4deg)"></div></div>
+<div class="axis">↑ Suku bunga</div><div class="note">Posisi titik hanya ilustrasi</div>
+<div class="bar"><div class="now">Sekarang: 3,75–4,00%</div><div class="when"><b>Kamis 02.00 WIB</b><span>Keputusan + titik baru keluar</span></div></div>
+<div class="foot"><span>Bukan saran keuangan.</span><span>@ardenxqg</span></div></section>
+<section class="slide"><div class="frame"></div>
+<h1>One Fed official, one dot.</h1><div class="sub">Each dot is one official's guess: where rates should be at the end of next year.</div>
+<div class="plot"><div class="gl" style="top:421px"></div><div class="yl" style="top:400px">3.50%</div>
+<div class="gl" style="top:345px"></div><div class="yl" style="top:324px">3.75%</div>
+<div class="gl" style="top:269px"></div><div class="yl" style="top:247px">4.00%</div>
+<div class="gl" style="top:191px"></div><div class="yl" style="top:170px">4.25%</div>
+<div class="gl" style="top:115px"></div><div class="yl" style="top:94px">4.50%</div>
+<div class="gl" style="top:39px"></div><div class="yl" style="top:17px">4.75%</div>
+<div class="dot" style="left:439px;top:400px;background:#E63946;transform:rotate(3deg)"></div>
+<div class="dot" style="left:377px;top:324px;background:#3A86FF;transform:rotate(-10deg)"></div>
+<div class="dot" style="left:439px;top:324px;background:#FFB703;transform:rotate(-14deg)"></div>
+<div class="dot" style="left:501px;top:324px;background:#FB8500;transform:rotate(1deg)"></div>
+<div class="dot" style="left:284px;top:247px;background:#2A9D8F;transform:rotate(-12deg)"></div>
+<div class="dot" style="left:346px;top:247px;background:#E63946;transform:rotate(-9deg)"></div>
+<div class="dot" style="left:408px;top:247px;background:#3A86FF;transform:rotate(-7deg)"></div>
+<div class="dot" style="left:470px;top:247px;background:#FFB703;transform:rotate(-13deg)"></div>
+<div class="dot" style="left:532px;top:247px;background:#FB8500;transform:rotate(-1deg)"></div>
+<div class="dot" style="left:594px;top:247px;background:#2A9D8F;transform:rotate(-2deg)"></div>
+<div class="dot" style="left:315px;top:170px;background:#E63946;transform:rotate(10deg)"></div>
+<div class="dot" style="left:377px;top:170px;background:#3A86FF;transform:rotate(1deg)"></div>
+<div class="dot" style="left:439px;top:170px;background:#FFB703;transform:rotate(4deg)"></div>
+<div class="dot" style="left:501px;top:170px;background:#FB8500;transform:rotate(-0deg)"></div>
+<div class="dot" style="left:563px;top:170px;background:#2A9D8F;transform:rotate(5deg)"></div>
+<div class="dot" style="left:377px;top:94px;background:#E63946;transform:rotate(-1deg)"></div>
+<div class="dot" style="left:439px;top:94px;background:#3A86FF;transform:rotate(-6deg)"></div>
+<div class="dot" style="left:501px;top:94px;background:#FFB703;transform:rotate(14deg)"></div>
+<div class="dot" style="left:439px;top:17px;background:#FB8500;transform:rotate(14deg)"></div></div>
+<div class="axis">↑ Interest rate</div><div class="note">Dot positions are illustrative</div>
+<div class="bar"><div class="now">Now: 3.75–4.00%</div><div class="when"><b>Thu 2am WIB</b><span>Rate decision + the new dots</span></div></div>
+<div class="foot"><span>Not financial advice.</span><span>@ardenxqg</span></div></section>
+</body></html>
