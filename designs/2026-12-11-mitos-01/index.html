@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Type;src:url(../../fonts/special-elite-latin-400-normal.woff2)}
+@font-face{font-family:Stamp;src:url(../../fonts/rubik-mono-one-latin-400-normal.woff2)}
+@font-face{font-family:Hand;src:url(../../fonts/caveat-latin-700-normal.woff2)}
+@font-face{font-family:Form;src:url(../../fonts/space-grotesk-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Form;src:url(../../fonts/space-grotesk-latin-700-normal.woff2);font-weight:700}
+:root{--paper:#DCEBDF;--line:#9DBFA6;--ink:#1E2A22;--violet:#5B36C9}
+body{margin:0;background:#777;padding:40px}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:var(--paper);color:var(--ink);font-family:Form}
+.slide:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(to bottom,transparent 0 63px,rgba(120,160,130,.28) 63px 65px);pointer-events:none}
+.frame{position:absolute;inset:48px;border:3px solid var(--ink)}
+.head{position:absolute;left:48px;right:48px;top:48px;height:110px;border-bottom:3px solid var(--ink);display:flex;align-items:center;justify-content:space-between;padding:0 40px;box-sizing:border-box;font-size:36px;font-weight:700}
+.head small{font-weight:400;font-size:30px}
+.field{position:absolute;left:96px;font-size:26px;font-weight:700;letter-spacing:.02em}
+.type{font-family:Type;position:absolute;left:96px;width:880px}
+.stamp{position:absolute;right:92px;top:420px;transform:rotate(-9deg);color:var(--violet);border:8px solid var(--violet);border-radius:14px;padding:16px 30px;font-family:Stamp;font-size:56px;line-height:1.05;text-align:center;opacity:.88;box-shadow:inset 0 0 0 5px var(--paper),inset 0 0 0 9px var(--violet);mix-blend-mode:multiply}
+.check{display:flex;align-items:center;gap:30px;font-family:Type;font-size:40px;margin-bottom:30px}
+.box{width:54px;height:54px;border:4px solid var(--ink);position:relative;flex:none}
+.box:after{content:"✓";position:absolute;left:4px;top:-34px;font-family:Hand;font-size:96px;color:var(--violet)}
+.foot{position:absolute;left:96px;right:96px;bottom:78px;display:flex;justify-content:space-between;font-size:24px}
+</style></head><body>
+<section class="slide">
+  <div class="frame"></div>
+  <div class="head"><span>Cek Fakta</span><small>No. 01</small></div>
+
+  <div class="field" style="top:212px">Katanya:</div>
+  <div class="type" style="top:262px;font-size:76px;line-height:1.12;width:900px">"Trading itu sama aja kayak judi."</div>
+
+  <div class="stamp">SETENGAH<br>BENAR</div>
+
+  <div class="field" style="top:610px">Faktanya:</div>
+  <div class="type" style="top:656px;font-size:40px;line-height:1.4">Tanpa rencana, trading memang mirip judi. Bedanya ada di 3 hal yang kamu tahu sebelum masuk:</div>
+
+  <div style="position:absolute;left:96px;top:860px">
+    <div class="check"><span class="box"></span>Kenapa kamu masuk</div>
+    <div class="check"><span class="box"></span>Kapan kamu keluar, untung atau rugi</div>
+    <div class="check"><span class="box"></span>Berapa uang yang siap hilang</div>
+  </div>
+
+  <div style="position:absolute;left:96px;right:96px;top:1140px;font-family:Hand;font-size:52px;line-height:1.1;color:var(--violet)">Kamu biasanya cek yang mana dulu?</div>
+
+  <div class="foot"><span>Bukan saran keuangan. Trading CFD berisiko tinggi.</span><span>@ardenxqg</span></div>
+</section>
+</body></html>

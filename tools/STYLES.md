@@ -18,8 +18,8 @@ Tools: tools/render_slides.py renders every .slide element in an HTML file to PN
 | Date | Post | Concept | Palette | Type |
 |---|---|---|---|---|
 | 4–8 Dec 2026 | NFP, oil, rupiah, Fed odds | Yellow poster / black bar chart (make.py) | #FFD43B, #0E0E0E | Inter |
-| 11 Dec 2026 (pending) | Mitos vs Fakta 01: trading = judi? | Government form + violet rubber stamp "SETENGAH BENAR", checkboxes with handwritten ticks | mint paper #DCEBDF, violet #5B36C9 | Special Elite, Rubik Mono One, Caveat, Space Grotesk |
-| 12 Dec 2026 (pending) | Trading dari Nol eps 1 (5 slides) | Money-changer LED rate board + dark XAUUSD terminal chart | cobalt #2340C8, navy #0C1A5B, LED amber #FFB21A | Bricolage Grotesque, VT323 |
+| 11 Dec 2026 | Mitos vs Fakta 01: trading = judi? | Government form + violet rubber stamp "SETENGAH BENAR", checkboxes with handwritten ticks | mint paper #DCEBDF, violet #5B36C9 | Special Elite, Rubik Mono One, Caveat, Space Grotesk |
+| 12 Dec 2026 | Trading dari Nol eps 1 (5 slides) | Money-changer LED rate board + dark XAUUSD terminal chart | cobalt #2340C8, navy #0C1A5B, LED amber #FFB21A | Bricolage Grotesque, VT323 |
 
 ## Concept backlog (unused)
 - Struk belanja / receipt: one candlestick = one day's receipt (good for chart reading).
