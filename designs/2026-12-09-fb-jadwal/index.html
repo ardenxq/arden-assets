@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><style>
+@font-face{font-family:Flap;src:url(../../fonts/rubik-mono-one-latin-400-normal.woff2)}
+@font-face{font-family:Sg;src:url(../../fonts/space-grotesk-latin-400-normal.woff2);font-weight:400}
+@font-face{font-family:Sg;src:url(../../fonts/space-grotesk-latin-700-normal.woff2);font-weight:700}
+body{margin:0;background:#777;padding:40px}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;background:#E9ECEF;font-family:Sg;color:#1B2A5A;
+ background-image:linear-gradient(#d9dde2 2px,transparent 2px),linear-gradient(90deg,#d9dde2 2px,transparent 2px);background-size:90px 90px}
+.stripe{position:absolute;left:0;right:0;top:0;height:26px;background:#F26B21}
+.navy{position:absolute;left:0;right:0;top:26px;height:10px;background:#1B2A5A}
+h1{position:absolute;left:80px;top:96px;margin:0;font-family:"Archivo Black";font-weight:400;font-size:72px;line-height:1.04;letter-spacing:-.01em;width:960px}
+.sub{position:absolute;left:82px;top:285px;font-size:32px;width:880px;line-height:1.35;color:#33415f}
+.board{position:absolute;left:60px;right:60px;top:410px;background:#12161C;border-radius:14px;padding:30px 28px 34px;box-shadow:0 10px 0 #0b0e12}
+.head{display:grid;grid-template-columns:200px 1fr 210px;gap:16px;color:#F5B700;font-size:22px;font-weight:700;letter-spacing:.04em;padding:0 6px 14px;border-bottom:2px solid #2a313b}
+.row{display:grid;grid-template-columns:200px 1fr 210px;gap:16px;padding:24px 6px;border-bottom:2px solid #2a313b;align-items:center}
+.row:last-child{border-bottom:0}
+.flaps{display:flex;gap:5px}
+.f{width:42px;height:66px;background:#262d37;border-radius:5px;color:#F4F4F4;font-family:Flap;font-size:38px;display:flex;align-items:center;justify-content:center;position:relative}
+.f:after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:#12161C}
+.dest{color:#F4F4F4;font-size:34px;font-weight:700;line-height:1.15}
+.dest small{display:block;color:#9aa6b8;font-size:24px;font-weight:400;margin-top:6px}
+.day{color:#9aa6b8;font-size:22px;margin-top:8px}
+.status{background:#F5B700;color:#12161C;font-weight:700;font-size:26px;padding:12px 14px;border-radius:6px;text-align:center}
+.line{position:absolute;left:82px;width:900px;top:920px;font-size:46px;font-weight:700;line-height:1.2}
+.note{position:absolute;left:82px;top:1060px;font-size:28px;color:#33415f}
+.foot{position:absolute;left:82px;right:82px;bottom:60px;display:flex;justify-content:space-between;font-size:24px;color:#33415f}
+</style></head><body>
+<section class="slide"><div class="stripe"></div><div class="navy"></div>
+<h1>Jadwal keberangkatan minggu ini</h1>
+<div class="sub">Gerakan harga emas sering ada jadwalnya. Ini dua “kereta” yang lewat Kamis.</div>
+<div class="board">
+ <div class="head"><span>JAM WIB</span><span>TUJUAN</span><span>STATUS</span></div>
+ <div class="row"><div><div class="flaps"><span class="f">0</span><span class="f">2</span><span class="f" style="width:18px;background:none">.</span><span class="f">0</span><span class="f">0</span></div><div class="day">Kamis dini hari</div></div>
+  <div class="dest">The Fed umumkan suku bunga<small>Bank sentral Amerika</small></div><div class="status">Siap-siap</div></div>
+ <div class="row"><div><div class="flaps"><span class="f">2</span><span class="f">0</span><span class="f" style="width:18px;background:none">.</span><span class="f">3</span><span class="f">0</span></div><div class="day">Kamis malam</div></div>
+  <div class="dest">Data inflasi Amerika<small>Seberapa cepat harga-harga naik</small></div><div class="status">Siap-siap</div></div>
+</div>
+<div class="line">Tahu jamnya, nggak kaget pas keretanya lewat.</div>
+<div class="note">Waktu Malaysia: tambah 1 jam.</div>
+<div class="foot"><span>Bukan saran keuangan.</span><span>Pips &amp; Coffee</span></div>
+</section></body></html>
