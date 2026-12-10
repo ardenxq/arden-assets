@@ -23,6 +23,7 @@ Tools: tools/render_slides.py renders every .slide element in an HTML file to PN
 | 9 Dec 2026 | Gold Sprint challenge (FB organic + Meta ad + Telegram) | Brand-colour poster: prize photo in black panel, Christmas lights, prize ornaments list | yellow #FFD43B, black #111 | Inter |
 | 10 Dec 2026 | US CPI preview (Threads ID + X EN) | Thermal grocery receipt on a teal checkout-belt background | teal #1F6F6B, receipt #FBFBF7, cream #F4F1E1 | Fraunces 900, DejaVu Sans Mono |
 | 10 Dec 2026 | Fed hike recap (Threads ID + X EN) | Amusement-park roller coaster track as the gold reaction path, callout labels | sky #CFE6FF, sand #F2DFC4, coral track #E4572E, navy #1D3557, cart yellow #FFC43D | Anton, Inter |
+| 10 Dec 2026 | Gold Sprint day 1 kickoff (Telegram + Threads ID + X EN) | Runner's race bib "TOP 10" pinned on a blue athletics track, start line, prize strip on bib | track blue #2459B3, panel #1A3F86, pine #0E6B4E, red #E0303A, white | Dela Gothic One, Space Grotesk |
 | 11 Dec 2026 | Mitos vs Fakta 01: trading = judi? | Government form + violet rubber stamp "SETENGAH BENAR", checkboxes with handwritten ticks | mint paper #DCEBDF, violet #5B36C9 | Special Elite, Rubik Mono One, Caveat, Space Grotesk |
 | 12 Dec 2026 | Trading dari Nol eps 1 (5 slides) | Money-changer LED rate board + dark XAUUSD terminal chart | cobalt #2340C8, navy #0C1A5B, LED amber #FFB21A | Bricolage Grotesque, VT323 |
 
