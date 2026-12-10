@@ -2,7 +2,7 @@
 
 Rule (9 Dec 2026): every post gets its own design concept. Do not reuse the concept of any of the last 5 posts. Take the concept from the post's subject (its everyday analogy, object or place), not from a template. Add a line here for every approved design.
 
-Keep constant on every post: the handle @ardenxqg, the disclaimer line where needed, plain Bahasa Indonesia (English on X). Everything else (palette, fonts, layout) can change.
+Keep constant on every post: the handle @ardenxqg and plain Bahasa Indonesia (English on X). No disclaimer line or "Bukan saran keuangan" on images (Andre's rule, 10 Dec 2026). Everything else (palette, fonts, layout) can change.
 
 Gold/XAUUSD posts can use a dark trading-terminal candlestick chart (tools/candles.py, MT5-like look). Rules for it:
 - Label it "Ilustrasi, bukan data asli" unless every candle is real, verified data.
